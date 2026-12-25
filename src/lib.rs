@@ -1,3 +1,4 @@
+#![allow(rustdoc::redundant_explicit_links)]
 // The public API is the crate contract, and an undocumented item is a
 // contract nobody can read. Denied at the crate root rather than in a
 // Makefile target, so it fails at the same moment as any other compile

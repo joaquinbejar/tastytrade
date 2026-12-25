@@ -31,6 +31,7 @@ unmaintained = "all"
 # fails and the decision gets made again instead of being inherited forever.
 ignore = [
     { id = "RUSTSEC-2021-0141", reason = "dotenv is unmaintained and superseded by dotenvy. It is used only by TastyTradeConfig::from_env to read a local .env the developer wrote, before any network or credential handling, and the advisory reports maintenance status rather than a vulnerability. Swapping it for dotenvy is a small self-contained change tracked separately; this exception lets the rest of the policy be enforced today instead of after that swap. owner=joaquinbejar expires=2026-12-31" },
+    { id = "RUSTSEC-2026-0543", reason = "chrono 0.4.x is marked unmaintained (no CVE, all versions affected). Transitive across the ecosystem with no safe upgrade available yet; re-evaluate when migrating to jiff/time. owner=joaquinbejar expires=2027-06-30" },
 ]
 
 [licenses]
