@@ -25,7 +25,7 @@ jobs:
     name: build on the declared MSRV
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # Read from the manifest rather than repeated here, so the two cannot
       # disagree: a bump to rust-version moves this job with it.
